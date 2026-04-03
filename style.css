@@ -1,0 +1,25 @@
+/* 1. Chế độ mặc định (Điện thoại - Mobile) */
+.box {
+    width: 100%; /* Chiếm hết chiều ngang màn hình */
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+/* 2. Chế độ Máy tính bảng (Tablet) - Kích hoạt tại 772px */
+@media screen and (min-width: 772px) {
+    .box {
+        width: 45%;      /* Rộng 45% theo yêu cầu */
+        display: inline-block; /* Để nằm ngang cạnh nhau */
+        margin: 2%;
+    }
+    img {
+        max-height: 30vh; /* Ảnh không quá 30% chiều cao màn hình */
+    }
+}
+
+/* 3. Chế độ Màn hình lớn (Desktop) - Kích hoạt tại 998px */
+@media screen and (min-width: 998px) {
+    .box {
+        width: 30%;      /* Rộng 30% theo yêu cầu */
+    }
+}
